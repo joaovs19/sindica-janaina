@@ -196,7 +196,7 @@ section[id] { scroll-margin-top: 80px; }
 
 /* ---------- Contato ---------- */
 .secao--contato { padding-block: 128px 104px; }
-.contato__apoio { max-width: 32em; margin: 20px 0 56px; font-size: 1.3125rem; line-height: 1.55; color: var(--claro); text-wrap: pretty; }
+.contato__apoio, .predios__apoio { max-width: 32em; margin: 20px 0 56px; font-size: 1.3125rem; line-height: 1.55; color: var(--claro); text-wrap: pretty; }
 .frase__texto { font-family: var(--texto); font-weight: 400; font-size: clamp(1.5rem, 3.2vw, 2.625rem); line-height: 1.7; letter-spacing: -0.005em; }
 .campo { width: var(--largura); padding: 0 0.1em; border: 0; border-bottom: 1px solid var(--campo-fio); border-radius: 0; background: none; color: var(--ouro); letter-spacing: inherit; transition: border-color 200ms ease; }
 .campo:focus { border-color: var(--ouro); }
