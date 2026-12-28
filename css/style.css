@@ -36,6 +36,9 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);       /* entrar, sair, responder */
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);   /* mover o que já está na tela */
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);    /* menu do celular */
+
+  --topo-altura: 80px;
+  --capa-altura: calc(100svh - var(--topo-altura));  /* topo + capa = a tela inteira */
 }
 
 /* ---------- Base ---------- */
@@ -95,7 +98,7 @@ section[id] { scroll-margin-top: 80px; }
 
 /* ---------- Capa ---------- */
 .capa { position: relative; overflow: hidden; background: radial-gradient(46% 70% at 77% 48%, var(--brilho) 0%, var(--preto) 72%) var(--preto); }
-.capa__palco { position: relative; display: flex; max-width: 1328px; min-height: 790px; margin-inline: auto; }
+.capa__palco { position: relative; display: flex; max-width: 1328px; min-height: max(790px, var(--capa-altura)); margin-inline: auto; }
 .capa__figura { position: absolute; right: 36px; bottom: 0; width: min(490px, 37vw); aspect-ratio: 490 / 772; }
 .capa__contorno { position: absolute; inset: 0 4% auto; height: 92%; }
 .capa__contorno svg { width: 100%; height: 100%; overflow: visible; }
@@ -275,15 +278,16 @@ select.campo { cursor: pointer; }
 
 @media (max-width: 840px) {
   .capa { background: radial-gradient(circle 340px at 50% 260px, var(--brilho) 0%, var(--preto) 100%) var(--preto); }
-  .capa__palco { flex-direction: column; min-height: 0; }
+  .capa__palco { flex-direction: column; min-height: var(--capa-altura); }
   .capa__figura { position: relative; right: auto; order: -1; width: min(300px, 74vw); margin: 20px auto 0; }
-  .capa__texto { max-width: none; padding-top: 36px; }
+  .capa__texto { flex: 1; max-width: none; padding-top: 36px; }
   .elevador { grid-template-columns: 58px minmax(0, 1fr); column-gap: 22px; }
   .elevador__cabine { top: 110px; height: 92px; font-size: 2rem; }
   .predio { grid-template-columns: 64px minmax(0, 1fr); gap: 22px; }
 }
 
 @media (max-width: 620px) {
+  :root { --topo-altura: 73px; }
   .secao { padding-block: 84px; }
   .so-largo { display: none; }
   .topo__barra { gap: 8px; padding-right: 10px; }
