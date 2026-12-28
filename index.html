@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janaina Silva, síndica profissional em Ponta Grossa</title>
+<meta name="description" content="Gestão condominial em Ponta Grossa com organização, transparência e resultado.">
+<meta name="theme-color" content="#0B0A08">
+<link rel="icon" href="assets/img/simbolo-ouro.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="topo">
+
+<header class="topo escuro">
+  <div class="topo__barra">
+    <a class="marca" href="#topo" aria-label="Janaina Silva, síndica profissional, início">
+      <img class="marca__simbolo" src="assets/img/simbolo-ouro.png" alt="" width="36" height="56">
+      <img class="marca__nome" src="assets/img/nome-ouro.png" alt="Janaina Silva" width="1000" height="102">
+    </a>
+    <nav class="topo__links" aria-label="Principal">
+      <a class="link" href="#sobre">Sobre</a>
+      <a class="link" href="#servicos">Serviços</a>
+      <a class="link" href="#diferenciais">Diferenciais</a>
+      <a class="link" href="#condominios">Condomínios</a>
+      <a class="link" href="#depoimentos">Depoimentos</a>
+    </nav>
+    <div class="topo__acoes">
+      <a class="botao botao--menor" href="#contato">Agendar<span class="so-largo"> conversa</span></a>
+      <button class="topo__menu" type="button" aria-label="Abrir ou fechar o menu" aria-expanded="false" aria-controls="menu">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 9h20M3 17h20"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="menu titulo" id="menu" aria-label="Menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#condominios">Condomínios</a>
+    <a href="#depoimentos">Depoimentos</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- CAPA: a única entrada animada do site -->
+  <section class="capa escuro">
+    <div class="capa__palco">
+      <div class="capa__figura">
+        <div class="capa__contorno" aria-hidden="true">
+          <svg viewBox="0 0 450 710" fill="none" stroke="#E6B450" stroke-width="2">
+            <rect x="2" y="2" width="446" height="706" rx="223" pathLength="1" style="--atraso: 100ms"/>
+            <rect x="20" y="20" width="410" height="670" rx="205" pathLength="1" style="--atraso: 220ms"/>
+          </svg>
+        </div>
+        <img class="capa__retrato" src="assets/img/janaina.webp" alt="Janaina Silva sorrindo, de braços cruzados, com blusa escura e colar dourado" width="853" height="1280">
+      </div>
+      <div class="capa__texto">
+        <div class="capa__centro">
+          <h1 class="titulo">
+            <span class="linha-titulo"><span>Contas abertas,</span></span>
+            <span class="linha-titulo"><span style="--atraso: 90ms">prédio em ordem,</span></span>
+            <span class="linha-titulo"><span style="--atraso: 160ms">morador ouvido.</span></span>
+          </h1>
+          <p class="capa__apoio surge" style="--atraso: 420ms">Janaina Silva é síndica profissional em Ponta Grossa. Ela cuida das finanças, da manutenção e da convivência do condomínio, e presta contas de cada decisão.</p>
+          <div class="capa__acoes surge" style="--atraso: 500ms">
+            <a class="botao" href="#contato">Agendar uma conversa <svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
+            <a class="link" href="#servicos">Conhecer os serviços</a>
+          </div>
+        </div>
+        <ul class="capa__frentes aparece" style="--atraso: 620ms">
+          <li>Controle financeiro</li>
+          <li>Mediação de conflitos</li>
+          <li>Valorização do patrimônio</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE: a frase escurece conforme a rolagem -->
+  <section class="secao secao--sobre" id="sobre">
+    <h2 class="manifesto titulo">Um condomínio tem orçamento, contratos, funcionários, obras e centenas de decisões por ano. Janaina assume tudo isso com método, sem tomar partido entre vizinhos.</h2>
+    <p class="sobre__texto">Ela acompanha obra no portão, confere nota fiscal, conversa com morador e explica direitos e deveres em linguagem simples. O conselho sabe o que está acontecendo antes de precisar perguntar.</p>
+    <dl class="ficha">
+      <div><dt>Atuação</dt><dd class="titulo">Ponta Grossa, PR</dd></div>
+      <div><dt>Experiência</dt><dd class="titulo">[ANOS]</dd></div>
+      <div><dt>Formação</dt><dd class="titulo">[CURSO]</dd></div>
+      <div><dt>Sob gestão hoje</dt><dd class="titulo">[Nº DE PRÉDIOS]</dd></div>
+    </dl>
+  </section>
+
+  <!-- SERVIÇOS: a cabine acompanha a rolagem e mostra o andar -->
+  <div class="faixa escuro">
+    <section class="secao elevador" id="servicos">
+      <div class="elevador__poco" aria-hidden="true">
+        <div class="elevador__cabine">
+          <div class="elevador__visor titulo">
+            <div class="elevador__rolo"><div>C</div><div>4</div><div>3</div><div>2</div><div>1</div><div>T</div></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h2 class="titulo titulo-secao">Do telhado ao térreo, cada andar tem responsável.</h2>
+
+        <article class="andar" data-andar="0">
+          <header><h3 class="titulo">Gestão condominial</h3><span>Cobertura</span></header>
+          <div class="andar__corpo">
+            <p>A condução completa do condomínio: rotina, equipe, documentos e obrigações legais sob uma só responsável.</p>
+            <ul><li>Representação legal</li><li>Funcionários e terceirizados</li><li>Seguros, laudos e documentos em dia</li></ul>
+          </div>
+        </article>
+
+        <article class="andar" data-andar="1">
+          <header><h3 class="titulo">Administração financeira</h3><span>4º andar</span></header>
+          <div class="andar__corpo">
+            <p>Orçamento realista, contas pagas no prazo e números que qualquer morador consegue ler.</p>
+            <ul><li>Previsão orçamentária anual</li><li>Acompanhamento da inadimplência</li><li>Balancete mensal com comprovantes</li></ul>
+          </div>
+        </article>
+
+        <article class="andar" data-andar="2">
+          <header><h3 class="titulo">Gestão de fornecedores</h3><span>3º andar</span></header>
+          <div class="andar__corpo">
+            <p>Contratação com critério, contrato claro e fiscalização do serviço depois da assinatura.</p>
+            <ul><li>Cotações comparadas lado a lado</li><li>Documentos e referências verificados</li><li>Prazos e entregas acompanhados</li></ul>
+          </div>
+        </article>
+
+        <article class="andar" data-andar="3">
+          <header><h3 class="titulo">Manutenção preventiva</h3><span>2º andar</span></header>
+          <div class="andar__corpo">
+            <p>O conserto barato é o que acontece antes da quebra. Cada equipamento tem data certa de revisão.</p>
+            <ul><li>Plano anual e vistorias</li><li>Elevadores, bombas, portões e incêndio</li><li>Obras com cronograma e fotos</li></ul>
+          </div>
+        </article>
+
+        <article class="andar" data-andar="4">
+          <header><h3 class="titulo">Assembleias</h3><span>1º andar</span></header>
+          <div class="andar__corpo">
+            <p>Pauta objetiva, material enviado antes e decisões registradas para que a reunião termine em ação.</p>
+            <ul><li>Convocação dentro do prazo</li><li>Condução imparcial</li><li>Ata e acompanhamento do decidido</li></ul>
+          </div>
+        </article>
+
+        <article class="andar" data-andar="5">
+          <header><h3 class="titulo">Relacionamento com moradores</h3><span>Térreo</span></header>
+          <div class="andar__corpo">
+            <p>Escuta, regra igual para todos e mediação antes que o problema vire processo.</p>
+            <ul><li>Canal definido para solicitações</li><li>Mediação entre vizinhos</li><li>Orientação sobre direitos e deveres</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- DIFERENCIAIS: data-nota (texto) destaca o data-parte (folha) de mesmo nome -->
+  <section class="secao" id="diferenciais">
+    <h2 class="titulo titulo-secao titulo-secao--centro">Transparência que cabe numa folha e chega todo mês.</h2>
+    <div class="folha">
+      <div class="folha__notas folha__notas--esquerda">
+        <div class="nota" data-nota="comunicacao"><h3 class="titulo">Comunicação eficiente</h3><p>Avisos curtos, no canal certo e com antecedência. Toda solicitação recebe retorno.</p></div>
+        <div class="nota" data-nota="organizacao"><h3 class="titulo">Organização</h3><p>Vencimentos, vistorias, seguros e garantias num calendário único, com responsável definido.</p></div>
+      </div>
+
+      <div class="folha__papel">
+        <figure>
+          <div class="folha__cabecalho">
+            <div><div class="titulo folha__nome">Prestação de contas</div><span data-parte="comunicacao">Resumo do mês para moradores</span></div>
+            <img src="assets/img/simbolo-verde.png" alt="" width="38" height="59">
+          </div>
+          <ul class="folha__contas">
+            <li><span>Pessoal e encargos</span><i style="width: 88%"></i></li>
+            <li><span>Água, energia e gás</span><i style="width: 61%"></i></li>
+            <li><span>Contratos de manutenção</span><i style="width: 44%"></i></li>
+            <li class="reserva"><span data-parte="estrategia">Fundo de reserva para obras</span><i style="width: 27%"></i></li>
+          </ul>
+          <ul class="folha__provas">
+            <li data-parte="organizacao"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9"/></svg>Agenda: vistorias, seguro e garantias</li>
+            <li data-parte="transparencia"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9"/></svg>Notas fiscais anexadas</li>
+            <li data-parte="contas"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9"/></svg>Conferido pelo conselho</li>
+          </ul>
+          <figcaption>Modelo ilustrativo, sem valores reais.</figcaption>
+        </figure>
+      </div>
+
+      <div class="folha__notas folha__notas--direita">
+        <div class="nota" data-nota="estrategia"><h3 class="titulo">Gestão estratégica</h3><p>Obras planejadas por prioridade e caixa, para proteger o valor do patrimônio.</p></div>
+        <div class="nota" data-nota="transparencia"><h3 class="titulo">Transparência</h3><p>Quem paga a taxa pode ver para onde ela vai, com contratos e comprovantes à mão.</p></div>
+        <div class="nota" data-nota="contas"><h3 class="titulo">Prestação de contas</h3><p>O conselho recebe os números mês a mês e chega à assembleia sem surpresas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONDOMÍNIOS: troque cada <div class="predio__foto"> por <img class="predio__foto" src="..." alt="..."> -->
+  <div class="faixa escuro">
+    <section class="secao secao--curta" id="condominios">
+      <h2 class="titulo titulo-secao">Condomínios sob os cuidados dela.</h2>
+      <ul class="predios">
+        <li class="predio"><div class="predio__foto">Foto</div><div class="predio__dados"><h3 class="titulo">[Nome do condomínio]</h3><p>[Bairro], [nº] unidades</p></div></li>
+        <li class="predio"><div class="predio__foto">Foto</div><div class="predio__dados"><h3 class="titulo">[Nome do condomínio]</h3><p>[Bairro], [nº] unidades</p></div></li>
+        <li class="predio"><div class="predio__foto">Foto</div><div class="predio__dados"><h3 class="titulo">[Nome do condomínio]</h3><p>[Bairro], [nº] unidades</p></div></li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- DEPOIMENTOS: a única tela dourada -->
+  <div class="faixa faixa--ouro">
+    <section class="secao secao--depoimentos" id="depoimentos">
+      <h2 class="depoimentos__titulo">Quem mora e quem fiscaliza conta como é.</h2>
+      <div class="falas" aria-live="polite">
+        <figure class="fala ativa"><blockquote class="titulo">[Um conselheiro conta o que mudou nas contas e na rotina do prédio]</blockquote><figcaption><strong>[Nome]</strong><br>[Presidente do conselho, condomínio]</figcaption></figure>
+        <figure class="fala"><blockquote class="titulo">[Um morador conta como foi atendido e como o problema foi resolvido]</blockquote><figcaption><strong>[Nome]</strong><br>[Morador, condomínio]</figcaption></figure>
+        <figure class="fala"><blockquote class="titulo">[Alguém conta sobre uma obra ou manutenção bem conduzida]</blockquote><figcaption><strong>[Nome]</strong><br>[Conselheiro, condomínio]</figcaption></figure>
+      </div>
+      <div class="falas__controles">
+        <span class="falas__contador">1 de 3</span>
+        <button class="botao botao--contorno" type="button" data-passo="-1" aria-label="Depoimento anterior"><svg class="seta seta--volta" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
+        <button class="botao botao--contorno" type="button" data-passo="1" aria-label="Próximo depoimento"><svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTATO: formulário em forma de frase -->
+  <div class="faixa escuro">
+    <section class="secao secao--contato" id="contato">
+      <h2 class="titulo titulo-secao">Conte como está o seu condomínio.</h2>
+      <p class="contato__apoio">Complete a frase. A primeira conversa serve para entender o prédio e o momento; a proposta vem depois, feita para esse caso.</p>
+
+      <form class="frase">
+        <div class="frase__texto titulo">Meu nome é
+          <input class="campo" name="nome" aria-label="Seu nome" placeholder="seu nome" required autocomplete="name" style="--largura: 7.5em"><span class="ponto">.</span>
+          Sou
+          <select class="campo" name="papel" aria-label="Seu papel no condomínio" style="--largura: 6em"><option>conselheiro</option><option>síndico</option><option>morador</option><option>da construtora</option></select>
+          no
+          <input class="campo" name="condominio" aria-label="Nome do condomínio" placeholder="condomínio" style="--largura: 8em">
+          e quero falar sobre
+          <input class="campo" name="assunto" aria-label="Assunto" placeholder="contas, obras, gestão" style="--largura: 11em"><span class="ponto">.</span>
+          Meu WhatsApp é
+          <input class="campo" name="telefone" type="tel" aria-label="Seu WhatsApp" placeholder="(42) 90000-0000" required autocomplete="tel" style="--largura: 8.5em"><span class="ponto">.</span>
+        </div>
+        <div class="frase__envio">
+          <button class="botao" type="submit">Enviar para Janaina <svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
+          <span>Seus dados são usados apenas para responder a este contato.</span>
+        </div>
+      </form>
+
+      <div class="enviado" role="status" tabindex="-1" hidden>
+        <p class="enviado__titulo titulo">Mensagem recebida.</p>
+        <p>Janaina vai responder pelo WhatsApp que você informou.</p>
+        <button class="link enviado__voltar" type="button">Enviar outra mensagem</button>
+      </div>
+
+      <dl class="canais">
+        <div><dt>WhatsApp</dt><dd>[(42) NÚMERO]</dd></div>
+        <div><dt>E-mail</dt><dd>[E-MAIL]</dd></div>
+        <div><dt>Instagram</dt><dd><a class="link" href="https://www.instagram.com/sindicajanaina/">@sindicajanaina</a></dd></div>
+        <div><dt>Atendimento</dt><dd>Ponta Grossa, PR</dd></div>
+      </dl>
+    </section>
+  </div>
+</main>
+
+<footer class="rodape escuro">
+  <img class="rodape__nome" src="assets/img/nome-ouro-grande.webp" alt="Janaina Silva" width="2560" height="261">
+  <div class="rodape__linha">
+    <p>Gestão condominial com organização, transparência e resultado.</p>
+    <nav aria-label="Rodapé"><a class="link" href="#sobre">Sobre</a><a class="link" href="#servicos">Serviços</a><a class="link" href="#condominios">Condomínios</a><a class="link" href="#contato">Contato</a></nav>
+  </div>
+  <div class="rodape__linha rodape__linha--final"><span>Janaina Silva, síndica profissional. [CNPJ]</span><a class="link" href="#topo">Voltar ao topo</a></div>
+</footer>
+
+<script src="js/main.js" defer></script>
+<!-- Só aparece no seu computador (arquivo local ou localhost). Remova antes de publicar. -->
+<script src="js/painel-teste.js" defer></script>
+</body>
+</html>
