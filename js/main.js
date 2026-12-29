@@ -18,6 +18,18 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+/* ---------- Links internos ----------
+   O deslize até a seção é do CSS (scroll-behavior). Quem pediu menos movimento
+   no sistema vai direto, e o conteúdo da seção surge com um fade. */
+const menosMovimento = matchMedia('(prefers-reduced-motion: reduce)');
+
+document.addEventListener('click', (e) => {
+  const link = e.target.closest('a[href^="#"]');
+  if (!link || !menosMovimento.matches) return;
+  const secao = document.querySelector(`section${link.hash}`);
+  secao?.animate({ opacity: [0, 1] }, { duration: 300, easing: getComputedStyle(secao).getPropertyValue('--ease-out') });
+});
+
 /* ---------- Elevador ----------
    A cabine fica parada na tela (position: sticky) e mostra o andar que está
    ao lado do centro dela. Cada número tem a altura do visor, e a porcentagem
