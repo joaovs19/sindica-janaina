@@ -252,7 +252,14 @@ select.campo { min-width: 7.4em; cursor: pointer; } /* cabe "da construtora" mai
 @keyframes afasta { to { transform: translateY(90px); } }
 @keyframes le { from { background-position: 0 100%; } to { background-position: 0 0; } }
 
-/* 3. Menos movimento: mantém os fades, tira os deslocamentos. */
+/* 3. Links internos: a página desliza até a seção, para mostrar onde ela fica.
+   O navegador interrompe o deslize se a pessoa rolar. Com menos movimento, o main.js
+   troca o deslize por um fade. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* 4. Menos movimento: mantém os fades, tira os deslocamentos. */
 @media (prefers-reduced-motion: reduce) {
   .linha-titulo > span, .capa__retrato, .surge { animation-name: aparece; }
   .capa__contorno rect { animation: none; stroke-dasharray: none; }
